@@ -234,6 +234,7 @@ print(f1.is_adjacent_to(f2))  # Affiche : True
 
 ## Notes supplémentaires
 
+- **Simplification automatique** : Les fractions sont simplifiées à la création ou après une opération.
 - **Gestion des exceptions** : La classe gère les erreurs liées aux types et aux dénominateurs nuls.
 
 ---
